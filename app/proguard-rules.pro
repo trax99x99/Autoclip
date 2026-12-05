@@ -1,0 +1,7 @@
+-keep class androidx.media3.** { *; }
+-dontwarn androidx.media3.**
+-keepclassmembers class * implements kotlinx.serialization.KSerializer { *; }
+-keepattributes *Annotation*, InnerClasses
+-dontwarn org.conscrypt.**
+-dontwarn org.bouncycastle.**
+-dontwarn org.openjsse.**
